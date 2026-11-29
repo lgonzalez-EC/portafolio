@@ -1,3 +1,6 @@
+gsap.set(".info-leo", { visibility: "visible" });
+gsap.set(".navbar", { visibility: "visible" });
+
 let logo = document.querySelector(".logo");
 
 gsap.from(logo, {

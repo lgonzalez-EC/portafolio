@@ -49,6 +49,7 @@ header {
     align-items: center;
     width: 100%;
     padding: 1rem 2rem;
+    visibility: hidden;
 }
 
 .nav-links.active {
@@ -107,6 +108,10 @@ header {
     .hero-section {
         min-height: 100vh;
     }
+}
+
+.info-leo {
+    visibility: hidden;
 }
 /***********************/
 /* Header End */
